@@ -1,4 +1,2 @@
-For a game jam
-
-
-How to make folder
+For Cozy Christmas Jam
+For Version History
